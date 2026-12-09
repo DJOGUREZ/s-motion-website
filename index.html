@@ -342,6 +342,11 @@ footer a{color:#424245}
 @keyframes beacon{0%,100%{opacity:0}50%{opacity:.9}}
 .vansvg .blink{animation:blink 1.4s steps(2,end) infinite}
 @media(prefers-reduced-motion:reduce){.vansvg *{animation:none!important}}
+
+.person .avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;margin:0 auto 18px;box-shadow:0 0 0 4px #fff,0 0 0 6px rgba(255,114,0,.85),0 18px 36px -18px rgba(0,0,0,.45);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.person{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.person:hover{transform:translateY(-4px);box-shadow:0 22px 44px -28px rgba(0,0,0,.35)}
+.person:hover .avatar{transform:scale(1.04)}
 </style>
 </head>
 <body>
@@ -862,8 +867,8 @@ footer a{color:#424245}
     </div>
     <p class="label">Ansprechpartner</p>
     <div class="rv people">
-      <div class="person"><strong>Ive Siebers</strong><a href="tel:+4915251688764">+49 152 51688764</a></div>
-      <div class="person"><strong>Dimitri Mai</strong><a href="tel:+4915251688761">+49 152 51688761</a></div>
+      <div class="person"><img class="avatar" src="images/ive-siebers.jpg" alt="Ive Siebers" width="600" height="600" loading="lazy"><strong>Ive Siebers</strong><a href="tel:+4915251688764">+49 152 51688764</a></div>
+      <div class="person"><img class="avatar" src="images/dimitri-mai.jpg" alt="Dimitri Mai" width="600" height="600" loading="lazy"><strong>Dimitri Mai</strong><a href="tel:+4915251688761">+49 152 51688761</a></div>
     </div>
     <p class="mailrow">E-Mail: <a href="mailto:info@s-motion-industrieservice.com">info@s-motion-industrieservice.com</a></p>
     <div class="addr">
